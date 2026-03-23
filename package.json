@@ -1,0 +1,62 @@
+{
+  "name": "bolt-deploy-cli",
+  "version": "1.0.0",
+  "description": "A CLI tool for deploying applications",
+  "main": "./out/extension.js",
+  "bin": {
+    "deploy": "./out/cli/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "dev": "ts-node src/cli/index.ts",
+    "start": "node out/cli/index.js",
+    "clean": "rimraf out"
+  },
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "chalk": "^4.1.2",
+    "commander": "^12.1.0",
+    "execa": "^5.1.1",
+    "inquirer": "^8.2.6",
+    "node-ssh": "^13.2.0",
+    "ora": "^5.4.1"
+  },
+  "devDependencies": {
+    "@types/archiver": "^6.0.3",
+    "@types/inquirer": "^8.2.10",
+    "@types/node": "^20.17.0",
+    "@types/vscode": "^1.110.0",
+    "rimraf": "^5.0.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "vscode": "^1.85.0"
+  },
+  "activationEvents": [
+    "onCommand:deploy.run",
+    "onCommand:deploy.rollback",
+    "onCommand:deploy.status"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "deploy.run",
+        "title": "Deploy App",
+        "category": "Deploy"
+      },
+      {
+        "command": "deploy.rollback",
+        "title": "Rollback Deploy",
+        "category": "Deploy"
+      },
+      {
+        "command": "deploy.status",
+        "title": "Check Server Status",
+        "category": "Deploy"
+      }
+    ]
+  }
+}
