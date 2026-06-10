@@ -187,22 +187,6 @@ Done!                      Website LIVE!
 
 ---
 
-## 🔮 Coming soon
-
-### Phase 2: Free hosting! 🆓
-
-No server needed.
-
-```bash
-deploy run
-```
-
-Then live at:
-
-```text
-yourname.bolt-deploy.com
-```
-
 FREE forever. 🚀
 
 ---
